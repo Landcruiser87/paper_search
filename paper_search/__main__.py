@@ -16,6 +16,8 @@ from .app import PaperSearch
 from . import __prog_name__, __version__
 
 WINDOWS = platform.system() == "Windows"
+LINUX = platform.system() == "Linux"
+MAC = platform.system() == "Mac"
 DEBUGPY_PORT = 5678
 
 def main():

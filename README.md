@@ -9,7 +9,7 @@
 
 ## Purpose
 
-The purpose of this repo is to perform a yearly survey of major machine learning conferences, arXiv, bioRxiv, medRxiv, and Semantic Scholar. Extract all the metadata, abstracts, and other information from all the papers and look for topic frequencies that show up.  
+The purpose of this repo is to perform a yearly survey of major machine learning conferences, arXiv, bioRxiv, medRxiv, Semantic Scholar, and Papers with Code. Extracts all the metadata, abstracts, and other information from all the papers and look for topic frequencies that show up.  
 
 ## Disclaimer 
 
