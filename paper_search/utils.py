@@ -8,7 +8,8 @@ import torch
 import asyncio
 import requests
 import datetime
-import contextlib
+import platform
+import contextlib 
 import subprocess
 import numpy as np
 import pandas as pd
@@ -351,7 +352,7 @@ class ArxivSearch(object):
             'referer': baseurl,
             'sec-ch-ua': f'"Not)A;Brand";v="99", "Google Chrome";v={chrome_version}, "Chromium";v={chrome_version}',
             'sec-ch-ua-mobile': '?0',
-            'sec-ch-ua-platform': '"Windows"',
+            'sec-ch-ua-platform': f'{platform.system()}',
             'sec-fetch-dest': 'document',
             'sec-fetch-mode': 'navigate',
             'sec-fetch-site': 'same-origin',
@@ -731,8 +732,7 @@ class xRxivBase(object):
             'referer': baseurl,
             'sec-ch-ua': f'"Google Chrome";v={chrome_version}, "Chromium";v={chrome_version}, "Not/A)Brand";v="24"',
             'sec-ch-ua-mobile': '?0',
-            # 'sec-ch-ua-platform': '"Windows"',
-            'sec-ch-ua-platform': '"Linux"',
+            'sec-ch-ua-platform': f'{platform.system()}',
             'sec-fetch-dest': 'document',
             'sec-fetch-mode': 'navigate',
             'sec-fetch-site': 'same-origin',
@@ -1087,7 +1087,7 @@ class PapersWithCode(object):
             "referer": "https://paperswithcode.co/",
             "sec-ch-ua": f'"Not:A-Brand";v="8", "Chromium";v="{chrome_version}", "Google Chrome";v="{chrome_version}"',
             "sec-ch-ua-mobile": "?0",
-            "sec-ch-ua-platform": "'Windows'",
+            "sec-ch-ua-platform": f"{platform.system()}",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "same-origin",
